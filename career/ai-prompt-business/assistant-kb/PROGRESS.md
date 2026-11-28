@@ -6,8 +6,8 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 |---|---|---|---|
 | 1 | 1–5 | Building and testing in Claude Code; Gems → skills | ✅ Done 2026-11-28 (CHUNK_1_Sources_1-5.md) |
 | 2 | 6–10 | AI tutoring research (Kestin RCT, Bastani PNAS, LearnLM, Claude learning mode, WWC study practice guide) | ✅ Done 2026-11-28 (CHUNK_2_Sources_6-10.md) |
-| 3 | 11–15 | Science of learning, tutoring meta-analysis, Indiana math standards, WWC algebra guide, NCTM | ⏭ Next |
-| 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | Not started |
+| 3 | 11–15 | Science of learning, tutoring meta-analysis, Indiana math standards, WWC algebra guide, NCTM | ✅ Done 2026-11-28 (CHUNK_3_Sources_11-15.md) |
+| 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | ⏭ Next |
 | 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | Not started |
 | 6 | 26–30 | FERPA (PTAC), IDOE AI guidance, federal AI funding, AI detector bias, WCAG | Not started |
 
@@ -17,5 +17,10 @@ After chunk 6: write `SYNTHESIS.md` (rules per assistant), then rebuild one assi
 - Source 7: use the Europe PMC full-text XML (the PNAS site is blocked).
 - Source 8: the arXiv abstract is thin; the rubric is in the HTML full text (arxiv.org/html/2407.12687v4, Table 13).
 - Source 10: the landing page lists the recommendations only; evidence levels are in the full guide PDF (not yet opened).
+- Source 11: the URL path says 2016, but the file is the second edition (PDF created May 2026).
+- Source 12: the NBER abstract page only; the full paper wasn't opened.
+- Source 13: the 2026 standards (adopted Oct 2026) take effect in 2027–28. The course PDFs and 2026–2023 correlation guides are linked from the page.
+- Source 14: evidence levels are in the summary PDF (wwc_algebra_summary_072115.pdf).
+- Source 15: the eight teaching practices are in the executive summary PDF (PtAExecutiveSummary.pdf), not on the landing page.
 - Source 22: only the Harvard Kennedy School summary page is readable (the journal is paywalled).
 - Source 28: news summary (the ed.gov original is blocked).
