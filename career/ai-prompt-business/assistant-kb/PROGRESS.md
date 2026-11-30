@@ -7,8 +7,8 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | 1 | 1–5 | Building and testing in Claude Code; Gems → skills | ✅ Done 2026-11-28 (CHUNK_1_Sources_1-5.md) |
 | 2 | 6–10 | AI tutoring research (Kestin RCT, Bastani PNAS, LearnLM, Claude learning mode, WWC study practice guide) | ✅ Done 2026-11-28 (CHUNK_2_Sources_6-10.md) |
 | 3 | 11–15 | Science of learning, tutoring meta-analysis, Indiana math standards, WWC algebra guide, NCTM | ✅ Done 2026-11-28 (CHUNK_3_Sources_11-15.md) |
-| 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | ⏭ Next |
-| 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | Not started |
+| 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | ✅ Done 2026-11-30 (CHUNK_4_Sources_16-20.md) |
+| 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | ⏭ Next |
 | 6 | 26–30 | FERPA (PTAC), IDOE AI guidance, federal AI funding, AI detector bias, WCAG | Not started |
 
 After chunk 6: write `SYNTHESIS.md` (rules per assistant), then rebuild one assistant at a time as a skill, with tests.
@@ -22,5 +22,9 @@ After chunk 6: write `SYNTHESIS.md` (rules per assistant), then rebuild one assi
 - Source 13: the 2026 standards (adopted Oct 2026) take effect in 2027–28. The course PDFs and 2026–2023 correlation guides are linked from the page.
 - Source 14: evidence levels are in the summary PDF (wwc_algebra_summary_072115.pdf).
 - Source 15: the eight teaching practices are in the executive summary PDF (PtAExecutiveSummary.pdf), not on the landing page.
+- Source 16: teacher materials require a login; only the landing, student unit list and family letter pages are public.
+- Source 17: arXiv abstract only (full paper not opened).
+- Source 19: the PDF download (viewcontent.cgi) returns HTTP 403; only the record page is readable. The formula is not yet sourced.
+- Source 20: evidence levels are in Table 2 of the full guide PDF (adlit_pg_082608.pdf).
 - Source 22: only the Harvard Kennedy School summary page is readable (the journal is paywalled).
 - Source 28: news summary (the ed.gov original is blocked).
