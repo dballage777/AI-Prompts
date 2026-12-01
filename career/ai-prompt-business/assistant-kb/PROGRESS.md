@@ -8,8 +8,8 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | 2 | 6–10 | AI tutoring research (Kestin RCT, Bastani PNAS, LearnLM, Claude learning mode, WWC study practice guide) | ✅ Done 2026-11-28 (CHUNK_2_Sources_6-10.md) |
 | 3 | 11–15 | Science of learning, tutoring meta-analysis, Indiana math standards, WWC algebra guide, NCTM | ✅ Done 2026-11-28 (CHUNK_3_Sources_11-15.md) |
 | 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | ✅ Done 2026-11-30 (CHUNK_4_Sources_16-20.md) |
-| 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | ⏭ Next |
-| 6 | 26–30 | FERPA (PTAC), IDOE AI guidance, federal AI funding, AI detector bias, WCAG | Not started |
+| 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | ✅ Done 2026-12-01 (CHUNK_5_Sources_21-25.md) |
+| 6 | 26–30 | FERPA (PTAC), IDOE AI guidance, federal AI funding, AI detector bias, WCAG | ⏭ Next |
 
 After chunk 6: write `SYNTHESIS.md` (rules per assistant), then rebuild one assistant at a time as a skill, with tests.
 
@@ -27,4 +27,7 @@ After chunk 6: write `SYNTHESIS.md` (rules per assistant), then rebuild one assi
 - Source 19: the PDF download (viewcontent.cgi) returns HTTP 403; only the record page is readable. The formula is not yet sourced.
 - Source 20: evidence levels are in Table 2 of the full guide PDF (adlit_pg_082608.pdf).
 - Source 22: only the Harvard Kennedy School summary page is readable (the journal is paywalled).
+- Source 21: the web page only; the full report PDF wasn't opened, and two findings are collapsed on the page.
+- Source 23: the full text is paywalled; abstract only.
+- Source 25: Education Fundamentals isn't on the mail-merge eligible plan list.
 - Source 28: news summary (the ed.gov original is blocked).
