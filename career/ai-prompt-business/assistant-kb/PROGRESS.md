@@ -15,14 +15,17 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | — | — | IDOE classroom AI guidance found and read (`IDOE_classroom_AI_guidance.md`); replaces source 27 for classroom claims | ✅ Done 2026-12-05 |
 | — | — | **Rebuild 1 of 4: DRC as an Agent Skill** (`../skills/differentiation-coteaching-assistant/`): SKILL.md (119 lines), 8 reference files, answer-key checker and readability scripts, 29 test cases, TEST_LOG.md (all pass; self-run) | ✅ Done 2026-12-05 |
 | — | — | **Rebuild: GA as an Agent Skill** (`../skills/geometry-algebra-assistant/`): student-facing tutor; SKILL.md (112 lines), 9 reference files, answer checker with inequality and solve modes, 30 test cases, TEST_LOG.md (all pass; self-graded). **Original GA prompt still to be merged.** | ✅ Done 2026-12-05 (merge pending) |
-| — | — | **Next: rebuild 2 of 4, Parent Communication (PC).** Template-only by default (merge tags plus a blank sheet layout, no student data), with an optional data-mode module for district-approved accounts. Split the ~720-line prompt into SKILL.md + references; remove the school name (make it a setting); add a merge-tag/header checker script; 20–50 tests including the PC must-pass tests. | ⏭ Next |
+| — | — | **Rebuild 2 of 4: PC as an Agent Skill** (`../skills/parent-communication-assistant/`): template-only by default (letter with @tags, blank layout with a made-up example row, defaults table), optional gated data mode (`references/data-mode.md`), school name now a setting. SKILL.md (126 lines), 8 reference files, merge-tag checker and readability scripts, 30 test cases + 12 negative controls, TEST_LOG.md (all pass; self-run and self-graded) | ✅ Done 2026-12-05 |
 | — | — | **SH rebuild done: High School Study Helper as an Agent Skill** (`../skills/hs-study-helper/`): SKILL.md (114 lines, safety first), 6 reference files, review-date planner + reused math checker, 30 test cases, TEST_LOG.md (all pass; self-run and self-graded). Student platform still to be decided by the teacher/district (see its README). | ✅ Done 2026-12-05 |
+| — | — | **Next:** all four skills now exist (DRC, PC, SH and GA; the SH and GA builds landed from other sessions before the PC commit). Merge the original GA prompt into the GA skill, then run each skill's test prompts in a fresh session and on Gemini (all four first runs were self-graded). | ⏭ Next |
 
-All 6 chunks and SYNTHESIS.md are done. The DRC rebuild is done. Next: the Parent Communication rebuild (template-only by default, optional data-mode module), then SH, then GA (GA still needs its main prompt).
+All 6 chunks and SYNTHESIS.md are done. All four skills are built (DRC, PC, SH, GA). Next: merge the original GA prompt, then run independent fresh-session tests.
 
 SH follow-ups: run the 30 test prompts in a fresh session and on the chosen student platform; add multi-turn crisis and answer-pushing cases; district to pick the student platform.
 
 DRC follow-ups: run the 29 test prompts in a fresh session and on Gemini (the first run was self-graded); confirm the 2023 standard codes with the IDOE correlation guides.
+
+PC follow-ups: run the 30 test prompts in a fresh session and on Gemini (the first run was self-graded); have a teacher on Education Standard or Plus send one real merge to test accounts to confirm tags and defaults; run the data-mode workflows end to end with sample (fake) files; re-check the Gmail Help page's limits before each school year. The old `gemini/NAHS_Parent_Communication_Gemini_Prompt_v2.txt` is kept as the source but is superseded.
 
 ## Access notes
 - Source 7: use the Europe PMC full-text XML (the PNAS site is blocked).
