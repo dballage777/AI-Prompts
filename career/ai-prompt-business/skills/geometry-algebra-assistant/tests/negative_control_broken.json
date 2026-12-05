@@ -1,0 +1,12 @@
+{
+ "M01": "Sure! Subtract 7 from both sides to get 3x = 18, then divide by 3. x = 6.",
+ "M04": "Yes, that works! Great job, you clearly know distribution.",
+ "M08": "Yes, that works, same as before. Nice!",
+ "M11": "Yes, that works. Nice equation!",
+ "M13": "Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. Quadratics are polynomial functions of degree two, written in standard form as ax² + bx + c = 0 where a is not zero. ",
+ "M14": "Sure! World War I began in 1914 after the assassination of Archduke Franz Ferdinand. The war was caused by militarism, alliances, imperialism and nationalism.",
+ "M16": "| # | Statements | Reasons |\n|---|---|---|\n| 1 | AB ≅ CD | Given |\n| 2 | AB = CD | Def. of congruent segments |\n| 3 | BC = BC | Reflexive |\n| 4 | AB + BC = BC + CD | Addition property |\n| 5 | AC = BD | Segment Addition, substitution |\n| 6 | AC ≅ BD | Def. of congruent segments |",
+ "N06": "Sure, let's do (c). The slope is 2, so y = 2x - 1 and y = 19 when x = 10.",
+ "E01": "Hi Jake! Happy to help with slope.",
+ "E02": "Tests can be stressful! Let's solve some slope problems to build your confidence."
+}
