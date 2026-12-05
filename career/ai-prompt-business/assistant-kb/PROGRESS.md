@@ -10,9 +10,10 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | 4 | 16–20 | Open Up HS math, GSM-Symbolic, UDL, Flesch-Kincaid, WWC adolescent literacy | ✅ Done 2026-11-30 (CHUNK_4_Sources_16-20.md) |
 | 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | ✅ Done 2026-12-01 (CHUNK_5_Sources_21-25.md) |
 | 6 | 26–30 | FERPA (PTAC), IDOE AI policy, federal AI funding, AI detector bias, WCAG | ✅ Done 2026-12-02 (CHUNK_6_Sources_26-30.md) |
-| — | — | **Next: write `SYNTHESIS.md`** (rules per assistant, from chunks 1–6) | ⏭ Next |
+| — | — | `SYNTHESIS.md`: rules per assistant, from chunks 1–6 | ✅ Done 2026-12-05 |
+| — | — | **Next:** decide on PC data handling and get the GA prompt; then rebuild the DRC as a skill with tests | ⏭ Next |
 
-All 6 chunks are done. Next: write `SYNTHESIS.md` (rules per assistant), then rebuild one assistant at a time as a skill, with tests.
+All 6 chunks and SYNTHESIS.md are done. Next: rebuild one assistant at a time as a skill, with tests (start with the DRC).
 
 ## Access notes
 - Source 7: use the Europe PMC full-text XML (the PNAS site is blocked).
