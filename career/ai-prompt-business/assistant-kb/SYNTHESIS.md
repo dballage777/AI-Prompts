@@ -139,6 +139,7 @@ Written 2026-12-05 from chunk files 1–6. Each rule cites its chunk and source,
 
 ## 7. Gaps and corrections
 - **Source 27 was the wrong IDOE document** (a nutrition-program AI policy). Indiana's *classroom* AI guidance still needs to be found and read before any "IDOE says" claims for classrooms. [C6-S27]
+  - **Update 2026-12-05:** found and read. See `IDOE_classroom_AI_guidance.md`. It supports H4 (no PII in public-facing tools), H5 (confirm with the technology department), H6 (human in the loop) and H8 (reconsider detectors).
 - Several sources were read as abstracts only: Kraft & Rogers [S22], Bergman & Chan [S23], the tutoring meta-analysis [S12], GSM-Symbolic [S17] and the AI-detector study [S29]. The Flesch-Kincaid PDF [S19] and the full Common Sense report [S21] weren't opened.
 - **Open question:** does a machine translation reviewed by a qualified translator meet the "competent translator" standard for parents with limited English? [C5-S24]
 - Most evidence is from studies of human tutoring or GPT-4-era AI, so it applies to these assistants by inference.

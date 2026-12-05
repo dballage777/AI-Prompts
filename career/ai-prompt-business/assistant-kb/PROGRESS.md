@@ -11,9 +11,14 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | 5 | 21–25 | Common Sense risk assessment, parent-communication studies, LEP parents, Gmail mail merge | ✅ Done 2026-12-01 (CHUNK_5_Sources_21-25.md) |
 | 6 | 26–30 | FERPA (PTAC), IDOE AI policy, federal AI funding, AI detector bias, WCAG | ✅ Done 2026-12-02 (CHUNK_6_Sources_26-30.md) |
 | — | — | `SYNTHESIS.md`: rules per assistant, from chunks 1–6 | ✅ Done 2026-12-05 |
-| — | — | **Next:** decide on PC data handling and get the GA prompt; then rebuild the DRC as a skill with tests | ⏭ Next |
+| — | — | Decisions: PC = template-only by default with optional data mode; rebuild order DRC → PC → SH → GA | ✅ Done 2026-12-05 |
+| — | — | IDOE classroom AI guidance found and read (`IDOE_classroom_AI_guidance.md`); replaces source 27 for classroom claims | ✅ Done 2026-12-05 |
+| — | — | **Rebuild 1 of 4: DRC as an Agent Skill** (`../skills/differentiation-coteaching-assistant/`): SKILL.md (119 lines), 8 reference files, answer-key checker and readability scripts, 29 test cases, TEST_LOG.md (all pass; self-run) | ✅ Done 2026-12-05 |
+| — | — | **Next: rebuild 2 of 4, Parent Communication (PC).** Template-only by default (merge tags plus a blank sheet layout, no student data), with an optional data-mode module for district-approved accounts. Split the ~720-line prompt into SKILL.md + references; remove the school name (make it a setting); add a merge-tag/header checker script; 20–50 tests including the PC must-pass tests. | ⏭ Next |
 
-All 6 chunks and SYNTHESIS.md are done. Next: rebuild one assistant at a time as a skill, with tests (start with the DRC).
+All 6 chunks and SYNTHESIS.md are done. The DRC rebuild is done. Next: the Parent Communication rebuild (template-only by default, optional data-mode module), then SH, then GA (GA still needs its main prompt).
+
+DRC follow-ups: run the 29 test prompts in a fresh session and on Gemini (the first run was self-graded); confirm the 2023 standard codes with the IDOE correlation guides.
 
 ## Access notes
 - Source 7: use the Europe PMC full-text XML (the PNAS site is blocked).
@@ -34,6 +39,6 @@ All 6 chunks and SYNTHESIS.md are done. Next: rebuild one assistant at a time as
 - Source 25: Education Fundamentals isn't on the mail-merge eligible plan list.
 - Source 28: news summary (the ed.gov original is blocked).
 - Source 26: the 14-page PTAC PDF (Feb 2014) is linked from the landing page; pages 1–10 read.
-- Source 27: the URL is IDOE's **nutrition-program** AI policy (2025-01, May 2025), not the classroom AI guidance. Find and read IDOE's instructional AI guidance before SYNTHESIS.md cites "IDOE" for classrooms.
+- Source 27: the URL is IDOE's **nutrition-program** AI policy (2025-01, May 2025), not the classroom AI guidance. **Resolved 2026-12-05:** the classroom "Artificial Intelligence (AI) Guidance" is linked from the IDOE Digital Learning page. Its Google Drive viewer showed no text, but the PDF opened through Drive's download link. Notes are in `IDOE_classroom_AI_guidance.md`.
 - Source 29: arXiv abstract only (full paper not opened).
 - Source 30: the quick reference now defaults to WCAG 2.2 (updated 22 Sep 2025); only selected criteria were read.

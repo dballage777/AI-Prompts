@@ -32,3 +32,19 @@ Update this file whenever the knowledge base changes. Add an entry: date, what c
   - Research prompts: accessible-only sources, an access log, and a replacement loop.
   - Files are the memory: re-read MEMORY_BRIEF and PROGRESS files after compaction.
 - **Applied in:** `prompts/Prompt_Architect_Master_Prompt_v2.txt` (`<field_lessons>`, topic knowledge bases as source D) and `prompts/claude/Topic_Learning_Master_Prompt_v2.txt`.
+
+## 2026-12-05: First assistant rebuilt as a portable Agent Skill (DRC)
+- **Built:** `career/ai-prompt-business/skills/differentiation-coteaching-assistant/`:
+  - a SKILL.md with portable frontmatter only;
+  - `references/` and `scripts/` folders;
+  - 29 tests and a dated test log.
+- **Lessons:**
+  - Compute any number you report. During testing, the model wrote a reading level without running the script. A test caught it.
+  - Answer keys need an independent second solve, not just substitution: substitution alone passes a quadratic key that is missing a root.
+  - Prove a grader isn't rubber-stamping with a negative control (deliberately broken replies).
+- **New source:** the Indiana Department of Education's classroom AI guidance (PDF dated 2026-10-26), linked from https://www.in.gov/doe/educators/digital-learning. It says:
+  - keep PII out of public-facing AI tools;
+  - confirm tools with the technology department;
+  - keep a human in the loop;
+  - reconsider AI detectors as the sole source of intervention.
+  - Notes: `career/ai-prompt-business/assistant-kb/IDOE_classroom_AI_guidance.md`.
