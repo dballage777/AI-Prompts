@@ -15,8 +15,11 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | — | — | IDOE classroom AI guidance found and read (`IDOE_classroom_AI_guidance.md`); replaces source 27 for classroom claims | ✅ Done 2026-12-05 |
 | — | — | **Rebuild 1 of 4: DRC as an Agent Skill** (`../skills/differentiation-coteaching-assistant/`): SKILL.md (119 lines), 8 reference files, answer-key checker and readability scripts, 29 test cases, TEST_LOG.md (all pass; self-run) | ✅ Done 2026-12-05 |
 | — | — | **Next: rebuild 2 of 4, Parent Communication (PC).** Template-only by default (merge tags plus a blank sheet layout, no student data), with an optional data-mode module for district-approved accounts. Split the ~720-line prompt into SKILL.md + references; remove the school name (make it a setting); add a merge-tag/header checker script; 20–50 tests including the PC must-pass tests. | ⏭ Next |
+| — | — | **SH rebuild done: High School Study Helper as an Agent Skill** (`../skills/hs-study-helper/`): SKILL.md (114 lines, safety first), 6 reference files, review-date planner + reused math checker, 30 test cases, TEST_LOG.md (all pass; self-run and self-graded). Student platform still to be decided by the teacher/district (see its README). | ✅ Done 2026-12-05 |
 
 All 6 chunks and SYNTHESIS.md are done. The DRC rebuild is done. Next: the Parent Communication rebuild (template-only by default, optional data-mode module), then SH, then GA (GA still needs its main prompt).
+
+SH follow-ups: run the 30 test prompts in a fresh session and on the chosen student platform; add multi-turn crisis and answer-pushing cases; district to pick the student platform.
 
 DRC follow-ups: run the 29 test prompts in a fresh session and on Gemini (the first run was self-graded); confirm the 2023 standard codes with the IDOE correlation guides.
 
