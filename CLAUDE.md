@@ -24,3 +24,6 @@ This repo stores reusable AI prompts and a persistent Claude Code knowledge base
 - Each prompt deliverable gets a plain-text `.txt` copy for pasting, plus a `.docx` when a formatted version helps.
 - Generate `.docx` from `.txt` with python-docx (headings from `PART`/`STEP` lines).
 - Prompts are user-facing documents, so write them in plain language with no model identifiers.
+
+## Recommendation letters
+- Default signature for letters written with `prompts/claude/Recommendation_Letter_Writer_Prompt_v1.txt`: David Ballage, Math Teacher, New Albany High School. Use it unless the writer gives a different one. Don't add a phone or email line.
