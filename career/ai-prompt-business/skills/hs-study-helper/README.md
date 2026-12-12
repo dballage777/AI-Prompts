@@ -30,8 +30,8 @@ What it won't do:
 ## Choosing a student platform (decide before rolling out)
 Things to know, as of December 2026:
 - **Gemini skills don't work with Guided Learning** (or Canvas or Deep Research) "for now."
-- **Gemini skills are for people over 18** signed in to a personal Google account. They're listed as coming soon to work and school accounts.
-- **Gems on education accounts end around June 2027.** Google is converting Gems to skills. Gems on personal accounts are read-only now and are removed on December 17, 2026.
+- **Gemini skills and age:** Google's pages disagree on access. A September 2026 Google update lists skills in the Gemini app for all Workspace customers and **all ages**, and Google's education transition guide says they're rolling out to students "of all ages." The Gems help page still says personal accounts over 18 only, with school accounts "soon." Skills in Docs and other Workspace apps are for users over 18 only. Check your school account before relying on it. Skills still don't support Guided Learning.
+- **Gems are ending:** Education Gems end **no sooner than June 1, 2027** (including Gems in Google Classroom and LMSs). Gems built inside Google Classroom or an LMS won't move over automatically, so copy their instructions out before then. Google is converting Gems to skills. Gems on personal accounts are read-only now and are removed on December 17, 2026.
 
 Options for your district to weigh:
 | Option | How it works | Things to check |

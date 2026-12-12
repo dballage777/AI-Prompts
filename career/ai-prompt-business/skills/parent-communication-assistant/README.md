@@ -40,7 +40,8 @@ It checks that every @tag matches a column header with a small program, and it g
 1. Gemini can import a `SKILL.md` from another platform (Mac app and web).
 2. Keep the folder name the same as the skill name, and include the `references/` and `scripts/` folders. A skill can hold up to 100 MB of files.
 3. Gemini's support for running scripts hasn't been tested yet. If the scripts don't run, the assistant checks tags by hand and marks them `[VERIFY: tags checked by hand only]`. Compare each @tag with your headers yourself.
-4. **Gems are ending:** education accounts lose Gems around **June 2027** (personal accounts sooner). Google is converting Gems to skills, which is why this version is a skill. Skills on school accounts were still listed as "coming soon" when this was written. Check what your account offers, and check with your technology department.
+4. **Gems are ending:** for education accounts, no sooner than **June 1, 2027**. Google is converting Gems to skills, which is why this version is a skill. Gems you built inside Google Classroom won't move over automatically, so copy their instructions out. Google's pages disagree on when school accounts get skills, so check what your account offers, and check with your technology department.
+5. Gemini accepts `.py` script files (no internet access, which these scripts don't need). Delete any `__pycache__` folder before uploading; Gemini rejects hidden files like `.pyc`.
 
 ## How to use it
 1. Say what you want to send: a weekly update with one thing to improve this week, a missing-work notice, a positive note, a progress update, an event, or your own letter converted for Gmail.

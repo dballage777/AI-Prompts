@@ -24,8 +24,8 @@ It's for students. Teacher materials and answer keys come from the separate **Di
 - **It supports you; it doesn't replace you.** It can still make mistakes. Encourage students to check important answers with you.
 
 ## Age and platform notes
-- **Gemini skills:** skills don't support Guided Learning (or Canvas and Deep Research) for now. Skills were available to people **over 18** on personal Google accounts and listed as "coming soon" for school accounts when this was written. So most high school students can't use this as a Gemini skill yet. Check what your district's account offers.
-- **Gems are ending:** education accounts lose Gems around **June 2027**. If your students use a Gem version, plan the switch before then.
+- **Gemini skills:** Google's pages disagree on access. A September 2026 Google update lists skills in the Gemini app for all Workspace customers and **all ages**, and Google's education transition guide says they're rolling out to students "of all ages." The Gems help page still says personal accounts over 18 only, with school accounts "soon." Skills in Docs and other Workspace apps are for users over 18 only. Check your school account before relying on it. Skills still don't support Guided Learning.
+- **Gems are ending:** Education Gems end **no sooner than June 1, 2027** (including Gems in Google Classroom and LMSs). Gems built inside Google Classroom or an LMS won't move over automatically, so copy their instructions out before then. If your students use a Gem version, plan the switch before then.
 - **Your existing student prompts** that tell students to "turn on Guided Learning" won't get Guided Learning inside a skill.
 - **Claude:** check the app's age rules and your district's approval before students use it.
 - **Scripts:** the answer checker needs Python 3. If the app can't run it, the tutor checks answers two ways by hand and tells the student to confirm with the teacher.

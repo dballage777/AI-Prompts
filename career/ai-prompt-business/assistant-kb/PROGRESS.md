@@ -17,6 +17,12 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
 | — | — | **Rebuild: GA as an Agent Skill** (`../skills/geometry-algebra-assistant/`): student-facing tutor; SKILL.md (112 lines), 9 reference files, answer checker with inequality and solve modes, 30 test cases, TEST_LOG.md (all pass; self-graded). **Original GA prompt still to be merged.** | ✅ Done 2026-12-05 (merge pending) |
 | — | — | **Rebuild 2 of 4: PC as an Agent Skill** (`../skills/parent-communication-assistant/`): template-only by default (letter with @tags, blank layout with a made-up example row, defaults table), optional gated data mode (`references/data-mode.md`), school name now a setting. SKILL.md (126 lines), 8 reference files, merge-tag checker and readability scripts, 30 test cases + 12 negative controls, TEST_LOG.md (all pass; self-run and self-graded) | ✅ Done 2026-12-05 |
 | — | — | **SH rebuild done: High School Study Helper as an Agent Skill** (`../skills/hs-study-helper/`): SKILL.md (114 lines, safety first), 6 reference files, review-date planner + reused math checker, 30 test cases, TEST_LOG.md (all pass; self-run and self-graded). Student platform still to be decided by the teacher/district (see its README). | ✅ Done 2026-12-05 |
+| 7 | — | Follow-up research (CHUNK_7_PC_Prep_Research.md):
+  - translation: federal parent guidance rescinded, now district policy;
+  - Google FERPA "School Official" terms for data mode;
+  - mail merge recheck: 1,500/day now shared with regular email;
+  - Gemini skills on school accounts and script uploads.
+  Applied to the PC skill (SKILL.md, language-access, gmail-merge-rules, data-mode, README) and to the DRC, SH and GA READMEs; all skill tests still pass. | ✅ Done 2026-12-12 |
 | — | — | **Next:** all four skills now exist (DRC, PC, SH and GA; the SH and GA builds landed from other sessions before the PC commit). Merge the original GA prompt into the GA skill, then run each skill's test prompts in a fresh session and on Gemini (all four first runs were self-graded). | ⏭ Next |
 
 All 6 chunks and SYNTHESIS.md are done. All four skills are built (DRC, PC, SH, GA). Next: merge the original GA prompt, then run independent fresh-session tests.

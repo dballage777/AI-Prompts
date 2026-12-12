@@ -33,8 +33,8 @@ Converting from older templates: drop spaces and symbols ("Student First Name" â
 Required means the teacher fills every row. Optional means Gmail uses the default if the cell is blank.
 
 ## Limits and notices
-- Up to **1,500 mail-merge recipients a day**. Work and school accounts have a 2,000-message total daily limit. For more families, split the sheet and send on different days.
-- **No Cc or Bcc** when a spreadsheet is linked. Plain-text mode can't use merge.
+- Up to **1,500 sends a day, counting regular email too**: once the teacher's regular and merge emails reach 1,500 that day, merge stops until the next day. School accounts have a 2,000-message total; the last 500 are for regular email. For more families, or on a heavy email day, split the sheet and send on different days. [Rechecked 2026-12-12]
+- **No Cc or Bcc** when a spreadsheet is linked (with recipients typed in by hand, one Cc or Bcc is allowed and is copied on every email). Plain-text mode can't use merge.
 - Gmail adds an **unsubscribe link** automatically. People in the school's own domain can't unsubscribe, but most parent emails are outside it, so families **can**. Families who unsubscribe won't get later merge messages, so required notices also need another channel (the school's messaging system, a printed letter or a phone call). [Applied from source 25]
 
 ## Merge steps for the teacher (Standard or Plus)

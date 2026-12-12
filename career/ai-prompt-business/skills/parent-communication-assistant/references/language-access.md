@@ -16,5 +16,7 @@ Source: U.S. Department of Education and Department of Justice fact sheet on com
 6. **Mark the language** of translated text: a heading that names the language, and where the platform allows, set the document or email language.
 7. Keep the @tags identical across languages, so one spreadsheet layout works for every version.
 
-## Open question (say so if asked)
-The 2015 fact sheet doesn't say whether a machine translation reviewed by a qualified translator meets the "competent translator" standard. Tell teachers to follow the district's translation policy.
+## Where the rules come from (say so if asked)
+- The 2015 federal fact sheet on parents with limited English was rescinded in August 2025. The U.S. Department of Justice now encourages "responsible use of artificial intelligence and machine translation." Its newer guidance is open for public comment. [knowledge base chunk 7]
+- So there's no current federal guidance on machine translation for schools. Treat translation as **district policy**: follow the district's translation process for anything official. Don't tell teachers what federal law requires.
+- "Never ask a student to translate" stays as a house rule, for privacy and accuracy.
