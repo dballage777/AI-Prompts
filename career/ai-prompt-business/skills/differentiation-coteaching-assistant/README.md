@@ -40,8 +40,9 @@ It checks math answer keys with a small program and gives reading levels as roug
 ## Option 3: Gemini (skills)
 1. Gemini can import a `SKILL.md` from another platform (Mac app and web).
 2. Keep the folder name the same as the skill name, and include the `references/` and `scripts/` folders. A skill can hold up to 100 MB of files.
-3. Gemini's support for running scripts hasn't been tested yet. If the scripts don't run, the assistant checks keys by hand and marks them `[VERIFY: checked by hand only]`. Re-solve those items yourself.
-4. **Gems are ending:** education accounts lose Gems around **June 2027** (personal accounts sooner). Google is converting Gems to skills, which is why this version is a skill. Skills on school accounts were still listed as "coming soon" when this was written. Check what your account offers.
+3. Upload the folder at gemini.google.com or in the Mac app. Delete any `__pycache__` folder first; Gemini rejects hidden files like `.pyc`.
+4. Gemini accepts `.py` script files, and these scripts don't need the internet, which Gemini requires. Whether Gemini actually runs them hasn't been tested yet. If the scripts don't run, the assistant checks keys by hand and marks them `[VERIFY: checked by hand only]`. Re-solve those items yourself.
+5. **Gems are ending:** for education accounts, no sooner than **June 1, 2027**. Google is converting Gems to skills, which is why this version is a skill. Gems you built inside Google Classroom won't move over automatically, so copy their instructions out. Google's pages disagree on when school accounts get skills (late 2026 or later), so check what your account offers.
 
 ## How to use it
 1. Say what you want: differentiate, reteach, challenge, co-teach, or feedback comments.

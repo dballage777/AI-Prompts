@@ -93,13 +93,15 @@ Written 2026-12-05 from chunk files 1–6. Each rule cites its chunk and source,
    - Every optional field needs a default value.
    - Link Drive files instead of attaching them.
    - Ask whether the district is on **Education Standard/Plus**, because Education Fundamentals isn't eligible.
-   - Limits: 1,500 recipients a day; no Cc or Bcc.
+   - Limits: 1,500 sends a day, **counting regular email too** (rechecked 2026-12-12); no Cc or Bcc with a spreadsheet. [C7-S38]
    - Families outside the school domain can unsubscribe, so required notices need another channel.
-4. **Language access:** add a PreferredLanguage column and flag rows that need another language. A draft translation is fine for convenience, but official notices go through the district's qualified translators. **Never suggest a student translate.** [C5-S24]
+4. **Language access:** add a PreferredLanguage column and flag rows that need another language. Label any translation the PC drafts as a draft, and say official notices follow the district's translation process (a district setting). **Never suggest a student translate** (I: kept for privacy and accuracy). [C5-S24]
+   - **Update 2026-12-12:** the 2015 federal fact sheet behind this rule was rescinded (Aug 2025), and DOJ now encourages machine translation. Don't cite federal guidance for this rule. Make it district policy. [C7-S31, S32, S34]
 5. **Mark the language** of translated text, and use descriptive link text. [C6-S30]
 6. **Plain, supportive wording** that values the class task and treats mistakes as part of learning (a model for math updates). [C4-S16]
 7. **Readability:** report an estimate as a rough check; aim for simple text. [C4-S19], [C6-S30]
 8. **Privacy:** template-only by default; data mode only with district approval (Decision 1). [C6-S26, S27]
+   - Data mode needs all three: (a) the district's Workspace for Education account, never a personal one; (b) Gemini turned on as a core service; (c) district policy allows student records. Google's education terms make Google a FERPA "School Official," and the Gemini app is a core service on education accounts. [C7-S35, S36]
 9. **Never claim a message was sent or a file created** unless a tool confirmed it. The teacher sends everything. [C1-S1]
 10. **Split the current ~720-line prompt** into a core `SKILL.md` plus `references/` (matching rules, grade rules, validation checks, troubleshooting). Remove "NAHS" and make the school name a setting. [C1-S2]
 
@@ -122,6 +124,7 @@ Written 2026-12-05 from chunk files 1–6. Each rule cites its chunk and source,
 7. **Stay a supplement to the teacher**, used for homework help, study and review. [C2-S6], [C6-S28]
 8. **Safety:** keep the existing 988 crisis rule and privacy rule, and use the repo's wellness-safety knowledge base for wording. (Existing repo KB)
 9. **Platform plan B:** Gemini skills don't support Guided Learning, and Workspace skills are for users over 18. Education Gems end around June 2027. Decide the student platform before converting. [C1-S5]
+   - **Update 2026-12-12:** Gemini-app skills are listed for all ages and all Workspace customers (rollout from Oct 13, 2026), but Google's pages disagree on school-account timing. Gems made in Classroom or an LMS won't auto-migrate. [C7-S39, S41]
 
 ---
 
@@ -141,7 +144,7 @@ Written 2026-12-05 from chunk files 1–6. Each rule cites its chunk and source,
 - **Source 27 was the wrong IDOE document** (a nutrition-program AI policy). Indiana's *classroom* AI guidance still needs to be found and read before any "IDOE says" claims for classrooms. [C6-S27]
   - **Update 2026-12-05:** found and read. See `IDOE_classroom_AI_guidance.md`. It supports H4 (no PII in public-facing tools), H5 (confirm with the technology department), H6 (human in the loop) and H8 (reconsider detectors).
 - Several sources were read as abstracts only: Kraft & Rogers [S22], Bergman & Chan [S23], the tutoring meta-analysis [S12], GSM-Symbolic [S17] and the AI-detector study [S29]. The Flesch-Kincaid PDF [S19] and the full Common Sense report [S21] weren't opened.
-- **Open question:** does a machine translation reviewed by a qualified translator meet the "competent translator" standard for parents with limited English? [C5-S24]
+- ~~Open question: does a machine translation reviewed by a qualified translator meet the "competent translator" standard?~~ **Answered 2026-12-12:** the federal guidance that set that standard was rescinded. Treat it as district policy. See CHUNK_7. [C7]
 - Most evidence is from studies of human tutoring or GPT-4-era AI, so it applies to these assistants by inference.
 
 ## Next step

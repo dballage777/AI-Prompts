@@ -48,3 +48,13 @@ Update this file whenever the knowledge base changes. Add an entry: date, what c
   - keep a human in the loop;
   - reconsider AI detectors as the sole source of intervention.
   - Notes: `career/ai-prompt-business/assistant-kb/IDOE_classroom_AI_guidance.md`.
+
+## 2026-12-12: Research for the Parent Communication rebuild (chunk 7)
+- **Translation:** the 2015 federal fact sheet on parents with limited English was rescinded (Aug 2025). DOJ rescinded its guidance for funding recipients and now encourages machine translation (July 2025 memo; guidance revised Oct 22, 2026). The assistants treat translation rules as district policy.
+- **Data mode:** Google's Workspace for Education terms (U.S.) make Google a FERPA "School Official." The Gemini app is a core service on education accounts.
+- **Mail merge:** the 1,500-a-day limit now counts regular email too. No Cc or Bcc with a spreadsheet.
+- **Gemini skills:**
+  - Gemini-app skills are listed for all ages. Workspace-app skills are for users over 18 only.
+  - `.py` uploads are accepted, but scripts that use the internet aren't supported.
+  - Classroom and LMS Gems won't auto-migrate.
+- **Details and sources:** `career/ai-prompt-business/assistant-kb/CHUNK_7_PC_Prep_Research.md`.
