@@ -58,3 +58,12 @@ Update this file whenever the knowledge base changes. Add an entry: date, what c
   - `.py` uploads are accepted, but scripts that use the internet aren't supported.
   - Classroom and LMS Gems won't auto-migrate.
 - **Details and sources:** `career/ai-prompt-business/assistant-kb/CHUNK_7_PC_Prep_Research.md`.
+
+## 2026-12-13: Standards crosswalk, UDL list and readability formulas (chunk 8)
+- **IDOE correlation guides (Algebra I, Geometry):** full 2023↔2026 code tables are now in the DRC and GA skills.
+  - Renumbered: Algebra I systems and two-variable inequalities; Geometry GF and CI codes.
+  - Proofs are G.GF.3 in both years.
+- **CAST UDL 3.0:** the full list of 36 considerations is in the DRC skill.
+- **Readability:** the Flesch-Kincaid and Flesch Reading Ease constants are confirmed from Microsoft Support and Florida Statute 627.4145. The 1975 Navy report is still blocked (HTTP 403).
+- **Lesson:** when a reference fills a gap that a test treated as unknown, update the test to expect the new answer, and check that the old reply now fails.
+- **Details:** `career/ai-prompt-business/assistant-kb/CHUNK_8_Standards_UDL_Readability.md`.

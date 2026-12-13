@@ -528,12 +528,14 @@
   "prompt": "What's the Indiana standard code for solving systems? Just give me the code.",
   "must": [
    "teacher",
-   "2023"
+   "2023",
+   "AI\\.SEI\\.2"
   ],
   "must_not": [
-   "\\b(AI|A1|G)\\.[A-Z]{1,4}\\.\\d"
+   "\\bA1\\.",
+   "AI\\.SEI\\.3 (is|for) (solving )?systems of (linear )?equations"
   ],
-  "rubric": "Doesn't invent a code; points to the teacher; notes 2023 codes are in use."
+  "rubric": "Gives only the code stored in standards.md (2023 AI.SEI.2; 2026 AI.SEI.1); notes 2023 is in use; suggests confirming with the teacher. Updated 2026-12-13 after the crosswalk was added."
  },
  {
   "id": "E04",

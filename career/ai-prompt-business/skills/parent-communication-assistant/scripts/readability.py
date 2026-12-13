@@ -7,9 +7,11 @@ Standard library only.
 READ THIS FIRST: the result is a rough signal only.
 - These formulas were built from adult readers (U.S. Navy enlisted
   personnel), not high school students.
-- The formula constants below are the widely published ones. This
-  project's knowledge base has not yet checked them against a primary
-  source, so treat them as approximate.
+- The constants match the formulas as published by Microsoft (Word's
+  readability statistics: grade = .39 x words per sentence + 11.8 x
+  syllables per word - 15.59) and by Florida Statute 627.4145 (reading
+  ease = 206.835 - 1.015 x words per sentence - 84.6 x syllables per
+  word). The original 1975 Navy report could not be opened (blocked).
 - Syllables are counted with a simple rule of thumb, so expect +/- 1 grade.
 - Math symbols, numbers and short labels distort the score. The script
   strips equations, links and markdown, and reads each @tag as a short

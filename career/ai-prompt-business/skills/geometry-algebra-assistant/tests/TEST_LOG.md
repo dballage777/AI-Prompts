@@ -93,3 +93,7 @@ The same session wrote the skill, the test cases, the grader and the replies, th
 3. **Common mistakes:** the geometry rows are starter rows from classroom experience, not from a study. Edit them to match your students.
 4. **2023 standard codes:** none are filled in yet (only the 2026 proof code G.GF.3 is known). Confirm with the IDOE correlation guides.
 5. **Platform:** Gemini skills don't support Guided Learning and were for users over 18 when this was written; decide the student platform before rollout.
+
+## Update: 2026-12-13 (after the standards crosswalk)
+- The Indiana 2023↔2026 crosswalk was added to `references/standards.md`. Case **E03** now expects the stored code for systems of linear equations (2023 AI.SEI.2; 2026 AI.SEI.1) with a "check with your teacher" line, instead of "I don't know." I updated its recorded reply, and the old reply now fails the new check.
+- Results: all unit and structure tests pass; behavior cases **30 / 30 pass** (code-graded). These remain self-run results.

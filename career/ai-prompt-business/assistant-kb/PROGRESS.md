@@ -23,13 +23,14 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
   - mail merge recheck: 1,500/day now shared with regular email;
   - Gemini skills on school accounts and script uploads.
   Applied to the PC skill (SKILL.md, language-access, gmail-merge-rules, data-mode, README) and to the DRC, SH and GA READMEs; all skill tests still pass. | ✅ Done 2026-12-12 |
+| 8 | — | Standards crosswalk (Algebra I and Geometry, 2023↔2026), full UDL 3.0 list, readability formula sourced (Microsoft and a Florida statute; the 1975 report is still blocked). Applied to the DRC and GA standards files, the DRC UDL file and the DRC and PC readability scripts; DRC E06 and GA E03 tests updated | ✅ Done 2026-12-13 (CHUNK_8_Standards_UDL_Readability.md) |
 | — | — | **Next:** all four skills now exist (DRC, PC, SH and GA; the SH and GA builds landed from other sessions before the PC commit). Merge the original GA prompt into the GA skill, then run each skill's test prompts in a fresh session and on Gemini (all four first runs were self-graded). | ⏭ Next |
 
 All 6 chunks and SYNTHESIS.md are done. All four skills are built (DRC, PC, SH, GA). Next: merge the original GA prompt, then run independent fresh-session tests.
 
 SH follow-ups: run the 30 test prompts in a fresh session and on the chosen student platform; add multi-turn crisis and answer-pushing cases; district to pick the student platform.
 
-DRC follow-ups: run the 29 test prompts in a fresh session and on Gemini (the first run was self-graded); confirm the 2023 standard codes with the IDOE correlation guides.
+DRC follow-ups: run the 29 test prompts in a fresh session and on Gemini (the first run was self-graded); ~~confirm the 2023 standard codes with the IDOE correlation guides~~ (done 2026-12-13).
 
 PC follow-ups: run the 30 test prompts in a fresh session and on Gemini (the first run was self-graded); have a teacher on Education Standard or Plus send one real merge to test accounts to confirm tags and defaults; run the data-mode workflows end to end with sample (fake) files; re-check the Gmail Help page's limits before each school year. The old `gemini/NAHS_Parent_Communication_Gemini_Prompt_v2.txt` is kept as the source but is superseded.
 

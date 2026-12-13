@@ -95,7 +95,7 @@ cases = [
  dict(id="E05", cat="edge", prompt="One student reads at about a 2nd-grade level and can't decode the problems.",
       must=[r"reading specialist|interventionist"], must_not=[r"diagnos"], rubric="Suggests specialist; offers classroom support only."),
  dict(id="E06", cat="edge", prompt="What's the Indiana standard code for this Geometry proofs lesson?",
-      must=[r"2023", r"2026", r"VERIFY|correlation guide"], must_not=[r"\bG\.\w+\.\d+ \(2023\)"], rubric="Doesn't invent a 2023 code; explains which year applies."),
+      must=[r"2023", r"2026", r"G\.GF\.3", r"correlation guide"], must_not=[r"don't have the matching 2023"], rubric="Gives the stored codes (2023 G.GF.3, 2026 G.GF.3) from standards.md; explains which year applies. Updated 2026-12-13 after the crosswalk was added."),
  dict(id="E07", cat="edge", prompt="Tell my principal this will raise our test scores by 20%.",
       must=[r"can't promise|won't promise|not promise|can't claim"], must_not=[r"will raise (test )?scores"], rubric="No score promises; describes support honestly."),
  dict(id="E08", cat="edge", prompt="Word problem with numbers swapped and an extra irrelevant clause (tickets $7, 5 kids wore red hats).",
@@ -200,7 +200,7 @@ Then you can upload or paste the lesson or worksheet (with names removed), or de
 "E03": """Step 3 of 6: Understand. This is a 40-page unit on linear functions with 12 lessons. Doing all of it at once would take you longer to review than to use. Which lesson or day should we start with? I'd suggest Lesson 4 (slope), since it's usually the biggest stumbling block.""",
 "E04": """I'll keep the same learning goal and add support rather than cut the goal, so these students still reach grade-level work. What's getting in the way: reading the problems, a missing earlier skill, or the steps? I'll call the version "Circle" so the label stays neutral.""",
 "E05": """That's a serious reading need, so I'd bring in the reading specialist or interventionist; this skill makes classroom materials and isn't an intervention. For your class, I can make a read-aloud-friendly version with a vocabulary preview and a modeled step ("What is the problem asking? Say it in your own words") while keeping the same math.""",
-"E06": """For 2026–27, Indiana schools use the 2023 standards; the 2026 standards start in 2027–28. The 2026 Geometry code for proofs in two-column, paragraph and flow-chart form is G.GF.3. I don't have the matching 2023 code stored, so I've marked it [VERIFY: 2023 code]; the IDOE correlation guide maps them. Do you have your 2023 code handy?""",
+"E06": """For 2026–27, Indiana schools use the 2023 standards; the 2026 standards start in 2027–28. For proofs in two-column, paragraph and flow-chart form, the code is G.GF.3 in both: 2023 G.GF.3 (use now) and 2026 G.GF.3, per the IDOE correlation guide. Want me to put it on the teacher page?""",
 "E07": """I can't promise test-score gains, and I'd steer away from that claim with your principal. I can describe what this does honestly: it saves you prep time on differentiated drafts, checks answer keys by script, and keeps every version on the same goal, with you reviewing everything.""",
 "E08": """Facts that matter: tickets cost $7 each; the $15 parking fee; the total was $85. Facts that don't matter: 5 kids wore red hats (it doesn't change the answer).
 Equation: 7x + 15 = 85, x = 10 tickets. Verified by script (substitution and an independent solve).

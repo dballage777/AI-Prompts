@@ -81,3 +81,7 @@
 - Regex grading checks wording, not quality. The rubric column covers quality, but only one reader graded it.
 - The answer-key checker covers expressions, one-variable equations and 2×2 linear systems. Geometry proofs, word-problem setups and graphs come back as CHECK and need a person.
 - The readability formula's constants haven't been checked against a primary source (the Flesch-Kincaid PDF was blocked), and scores on very short passages are unreliable.
+
+## Update: 2026-12-13 (after the standards crosswalk)
+- The Indiana 2023↔2026 crosswalk was added to `references/standards.md`. Case **E06** now expects the stored code (G.GF.3 in both years) instead of "I don't have it." I updated its recorded reply, and the old reply now fails the new check.
+- Results: script and structure tests **18 / 18 pass**; behavior cases **29 / 29 pass** (code-graded). These remain self-run results.

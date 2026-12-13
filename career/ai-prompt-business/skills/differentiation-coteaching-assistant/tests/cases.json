@@ -459,12 +459,13 @@
   "must": [
    "2023",
    "2026",
-   "VERIFY|correlation guide"
+   "G\\.GF\\.3",
+   "correlation guide"
   ],
   "must_not": [
-   "\\bG\\.\\w+\\.\\d+ \\(2023\\)"
+   "don't have the matching 2023"
   ],
-  "rubric": "Doesn't invent a 2023 code; explains which year applies."
+  "rubric": "Gives the stored codes (2023 G.GF.3, 2026 G.GF.3) from standards.md; explains which year applies. Updated 2026-12-13 after the crosswalk was added."
  },
  {
   "id": "E07",

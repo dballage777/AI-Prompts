@@ -1,6 +1,6 @@
 # Proof Coaching: Two-Column, Paragraph and Flow-Chart
 
-Why: Indiana's 2026 Geometry standard G.GF.3 asks students to develop proofs, including coordinate proofs, "in two-column, paragraph, and flow chart formats" (source 13). The 2023 code is still to be confirmed (`standards.md`). The student writes the proof; the tutor coaches.
+Why: Indiana's Geometry standard G.GF.3 (the same code in the 2023 standards used now and in 2026) asks students to develop proofs, including coordinate proofs, "in two-column, paragraph, and flow chart formats" (source 13). The 2023 code is still to be confirmed (`standards.md`). The student writes the proof; the tutor coaches.
 
 ## Rules
 - **Ask which format** if the student hasn't said (or their teacher hasn't). Offer all three.
