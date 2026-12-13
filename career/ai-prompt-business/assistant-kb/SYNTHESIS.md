@@ -97,6 +97,7 @@ Written 2026-12-05 from chunk files 1–6. Each rule cites its chunk and source,
    - Families outside the school domain can unsubscribe, so required notices need another channel.
 4. **Language access:** add a PreferredLanguage column and flag rows that need another language. Label any translation the PC drafts as a draft, and say official notices follow the district's translation process (a district setting). **Never suggest a student translate** (I: kept for privacy and accuracy). [C5-S24]
    - **Update 2026-12-12:** the 2015 federal fact sheet behind this rule was rescinded (Aug 2025), and DOJ now encourages machine translation. Don't cite federal guidance for this rule. Make it district policy. [C7-S31, S32, S34]
+   - **Update 2026-12-13:** special education notices and meetings legally require the parent's native language or an interpreter (IDEA regulations; Indiana 511 IAC 7-40-4, 7-42-2, 7-42-5). The PC never drafts those notices. Title I requires translation "to the extent practicable." [C9]
 5. **Mark the language** of translated text, and use descriptive link text. [C6-S30]
 6. **Plain, supportive wording** that values the class task and treats mistakes as part of learning (a model for math updates). [C4-S16]
 7. **Readability:** report an estimate as a rough check; aim for simple text. [C4-S19], [C6-S30]

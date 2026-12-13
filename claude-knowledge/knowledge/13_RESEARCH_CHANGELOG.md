@@ -67,3 +67,11 @@ Update this file whenever the knowledge base changes. Add an entry: date, what c
 - **Readability:** the Flesch-Kincaid and Flesch Reading Ease constants are confirmed from Microsoft Support and Florida Statute 627.4145. The 1975 Navy report is still blocked (HTTP 403).
 - **Lesson:** when a reference fills a gap that a test treated as unknown, update the test to expect the new answer, and check that the old reply now fails.
 - **Details:** `career/ai-prompt-business/assistant-kb/CHUNK_8_Standards_UDL_Readability.md`.
+
+## 2026-12-13: Laws on translation for parents (chunk 9)
+- Federal guidance was withdrawn (chunk 7), but regulations still bind.
+  - IDEA (34 CFR 300.503(c), 300.322(e)) and Indiana Article 7 (511 IAC 7-40-4, 7-42-2, 7-42-5) require special education notices in the parent's native language and interpreters at meetings.
+  - Title I (20 U.S.C. 6312(e)(4), 6318) requires translation "to the extent practicable."
+- The PC skill never drafts special education notices and treats how translations are checked as district policy.
+- **Lesson:** "guidance rescinded" isn't the same as "no legal requirement." Check the statutes and regulations before concluding.
+- **Details:** `career/ai-prompt-business/assistant-kb/CHUNK_9_Translation_Law.md`.

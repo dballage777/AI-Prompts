@@ -24,6 +24,7 @@ Source list: `../10_Top30_Sources_URL_List.txt` (30 sources, access checked 2026
   - Gemini skills on school accounts and script uploads.
   Applied to the PC skill (SKILL.md, language-access, gmail-merge-rules, data-mode, README) and to the DRC, SH and GA READMEs; all skill tests still pass. | ✅ Done 2026-12-12 |
 | 8 | — | Standards crosswalk (Algebra I and Geometry, 2023↔2026), full UDL 3.0 list, readability formula sourced (Microsoft and a Florida statute; the 1975 report is still blocked). Applied to the DRC and GA standards files, the DRC UDL file and the DRC and PC readability scripts; DRC E06 and GA E03 tests updated | ✅ Done 2026-12-13 (CHUNK_8_Standards_UDL_Readability.md) |
+| 9 | — | Translation law: IDEA and Indiana Article 7 require native-language special education notices and interpreters; Title I requires "to the extent practicable." Applied to the PC `language-access.md` and SYNTHESIS | ✅ Done 2026-12-13 (CHUNK_9_Translation_Law.md) |
 | — | — | **Next:** all four skills now exist (DRC, PC, SH and GA; the SH and GA builds landed from other sessions before the PC commit). Merge the original GA prompt into the GA skill, then run each skill's test prompts in a fresh session and on Gemini (all four first runs were self-graded). | ⏭ Next |
 
 All 6 chunks and SYNTHESIS.md are done. All four skills are built (DRC, PC, SH, GA). Next: merge the original GA prompt, then run independent fresh-session tests.
